@@ -1,0 +1,15 @@
+{
+  "models": {"HallsEnemies": 138382498027722, "HallsBosses": 123587204912494, "HallsBossFX": 123071311666757, "HallsKit": 118924816306594, "HallsTraps": 77590280712504},
+  "anims": {
+    "DrownedSailor_Idle": 111119457793531, "DrownedSailor_Walk": 75240366938051, "DrownedSailor_Attack": 91147684328230,
+    "SirenArcher_Idle": 98887038557672, "SirenArcher_Walk": 138359780000685, "SirenArcher_Attack": 123903347817669,
+    "ReefCrab_Idle": 108780749353267, "ReefCrab_Walk": 134796245097512, "ReefCrab_Attack": 91406578950321,
+    "BloatPuffer_Idle": 106271029060839, "BloatPuffer_Walk": 116498269337421, "BloatPuffer_Attack": 77713029567438,
+    "RiptideLurker_Idle": 79819717706048, "RiptideLurker_Walk": 115723861001556, "RiptideLurker_Attack": 80648584780214,
+    "BroodKeeper_Idle": 123496342010491, "BroodKeeper_Walk": 92357987410259, "BroodKeeper_Attack": 138747946920934, "BroodKeeper_Summon": 80411593995554,
+    "Spawnling_Idle": 131238538531134, "Spawnling_Walk": 81303393536134, "Spawnling_Attack": 102807900144209,
+    "DeepChanter_Idle": 131472740903977, "DeepChanter_Walk": 123973223932803, "DeepChanter_Attack": 123421205169439, "DeepChanter_Buff": 106561339487219,
+    "Tidecaller_Idle": 107692726841534, "Tidecaller_Walk": 133972739808156, "Tidecaller_Attack": 90751602036629, "Tidecaller_Undertow": 106701814391255, "Tidecaller_Geyser": 88950637035809, "Tidecaller_Breaker": 87852971832902,
+    "Matriarch_Idle": 80968829848117, "Matriarch_Walk": 111685942635252, "Matriarch_Attack": 137034798334479, "Matriarch_Tentacles": 95307000438358, "Matriarch_Wave": 74591645474401, "Matriarch_Ink": 130902076595867, "Matriarch_Maelstrom": 119865997385268, "Matriarch_Summon": 126055762599386
+  }
+}
